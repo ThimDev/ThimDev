@@ -6,8 +6,6 @@
 
 <img src="assets/project-tnhosting.svg" width="100%" alt="TN Hosting : vitrine et espace client d'un hébergeur">
 
-<img src="assets/project-dynamic-windows.svg" width="49%" alt="Dynamic Windows"> <img src="assets/project-keyoverlay.svg" width="49%" alt="KeyOverlay">
-
 <img src="assets/stack.svg" width="100%" alt="Stack">
 
 <a href="mailto:pro@thimdev.fr"><img src="assets/contact.svg" width="100%" alt="Contact : pro@thimdev.fr"></a>
