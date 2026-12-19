@@ -1,6 +1,8 @@
 <a href="https://thimdev.fr"><img src="assets/hero-12190256.svg" width="100%" alt="ThimDev"></a>
 
+<p align="center">
 <a href="https://radio.thimdev.fr"><img src="assets/project-radio-12190256.svg" width="32%" alt="CookYourRadio"></a> <a href="https://cookyourstudio.thimdev.fr"><img src="assets/project-cookyourstudio-12190256.svg" width="32%" alt="CookYourStudio"></a> <img src="assets/project-tnhosting-12190256.svg" width="32%" alt="TN Hosting">
+</p>
 
 <img src="assets/stack-12190256.svg" width="100%" alt="Stack">
 
